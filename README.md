@@ -15,8 +15,8 @@ A simple task management application built with Laravel. It allows users to crea
 **1. Clone the repository**
 
 ```bash
-git clone <repository-url>
-cd taskflow
+git clone https://github.com/AlSt2002/TaskFlow.git
+cd TaskFlow
 ```
 
 **2. Install PHP dependencies**
